@@ -5,7 +5,8 @@ clients using `web-securestorage`, while keeping normal API responses unchanged.
 Handlers call `Write` when returning sensitive values and `Read` when they need
 them later.
 
-A signer (`WithSigner`) can sign values before storing or returning them.
+Opted-in browser clients get `null` in the JSON response. Normal clients get
+the original value.
 
 ## Install
 
