@@ -14,10 +14,6 @@ the original value.
 go get github.com/eriicafes/go-securestorage
 ```
 
-```go
-import "github.com/eriicafes/go-securestorage"
-```
-
 ## Usage
 
 Create a `SecureStorage` value, then define the values your handlers read
