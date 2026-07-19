@@ -40,7 +40,7 @@ jobs:
         id: changesets
         uses: changesets/action@v1
         with:
-          publish: pnpm changeset tag
+          publish: npx changeset tag
 
       - name: Push Release Tags
         if: steps.changesets.outputs.published == 'true'
